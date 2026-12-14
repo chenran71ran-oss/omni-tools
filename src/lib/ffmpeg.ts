@@ -1,8 +1,24 @@
 import { FFmpeg } from '@ffmpeg/ffmpeg';
-import { toBlobURL } from '@ffmpeg/util';
 
-const CORE_VERSION = '0.12.6';
-const BASE_URL = `https://unpkg.com/@ffmpeg/core@${CORE_VERSION}/dist/esm`;
+async function loadCore(ffmpeg: FFmpeg): Promise<void> {
+  const response = await fetch('/vendor/ffmpeg-core.wasm.bin');
+  if (!response.ok || !response.body) {
+    throw new Error(`FFmpeg WASM: HTTP ${response.status}`);
+  }
+  const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
+  const wasm = await new Response(stream, {
+    headers: { 'Content-Type': 'application/wasm' }
+  }).blob();
+  const wasmURL = URL.createObjectURL(wasm);
+  try {
+    await ffmpeg.load({
+      coreURL: new URL('/vendor/ffmpeg-core.js', location.origin).href,
+      wasmURL
+    });
+  } finally {
+    URL.revokeObjectURL(wasmURL);
+  }
+}
 
 let ffmpegInstance: FFmpeg | null = null;
 let loadingPromise: Promise<FFmpeg> | null = null;
@@ -21,16 +37,7 @@ async function getFFmpeg(): Promise<FFmpeg> {
     loadingPromise = (async () => {
       const ffmpeg = new FFmpeg();
 
-      await ffmpeg.load({
-        coreURL: await toBlobURL(
-          `${BASE_URL}/ffmpeg-core.js`,
-          'text/javascript'
-        ),
-        wasmURL: await toBlobURL(
-          `${BASE_URL}/ffmpeg-core.wasm`,
-          'application/wasm'
-        )
-      });
+      await loadCore(ffmpeg);
 
       ffmpegInstance = ffmpeg;
 

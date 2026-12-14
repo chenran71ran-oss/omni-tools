@@ -15,7 +15,13 @@
     "copyFailed": "Failed to copy: {{error}}",
     "dropFileHere": "Drop your {{type}} here",
     "fileCopied": "File copied",
-    "selectFileDescription": "Click here to select a {{type}} from your device, press Ctrl+V to use a {{type}} from your clipboard, or drag and drop a file from desktop"
+    "selectFileDescription": "Click here to select a {{type}} from your device, press Ctrl+V to use a {{type}} from your clipboard, or drag and drop a file from desktop",
+    "types": {
+      "image": "Image",
+      "audio": "Audio",
+      "video": "Video",
+      "pdf": "PDF"
+    }
   },
   "categories": {
     "audio": {
@@ -238,7 +244,9 @@
     "copied": "File copied",
     "copyFailed": "Failed to copy: {{error}}",
     "loading": "Loading... This may take a moment.",
-    "result": "Result"
+    "result": "Result",
+    "ready": "File ready. Click below to download.",
+    "downloadAll": "Download All as ZIP"
   },
   "toolMultipleInput": {
     "deleteFile": "Delete file",

@@ -46,3 +46,5 @@ dist.zip
 error.txt
 
 .idea/
+
+/public/vendor/

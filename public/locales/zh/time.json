@@ -84,7 +84,7 @@
   },
   "crontabGuru": {
     "description": "用中文解析和解释 cron 表达式。即时了解任何 cron 计划的作用，验证语法，并一次处理多个表达式。",
-    "longDescription": "Crontab Guru 是一个 cron 表达式解析器和验证器，可将复杂的 cron 语法转换为清晰易读的描述。无论您是在安排自动备份、系统维护任务还是 CI/CD 流水线，此工具都能帮助您准确了解您的任务何时运行。支持标准的 5 字段 cron 表达式，实时验证语法，并一次处理多个表达式——每行一个。支持英语、法语、西班牙语、德语、日语、中文、葡萄牙语、荷兰语和俄语。",
+    "longDescription": "Cron 表达式解析器 是一个 cron 表达式解析器和验证器，可将复杂的 cron 语法转换为清晰易读的描述。无论您是在安排自动备份、系统维护任务还是 CI/CD 流水线，此工具都能帮助您准确了解您的任务何时运行。支持标准的 5 字段 cron 表达式，实时验证语法，并一次处理多个表达式——每行一个。支持英语、法语、西班牙语、德语、日语、中文、葡萄牙语、荷兰语和俄语。",
     "shortDescription": "用简单语言解析和解释 cron 表达式",
     "title": "Crontab Guru"
   },
@@ -150,5 +150,72 @@
     "zeroPaddingDescription": "使所有时间部分始终为两位数宽度。",
     "zeroPrintDescription": "将删除的部分显示为零值“00”。",
     "zeroPrintTruncatedParts": "零打印截断部件"
+  },
+  "convertDateToUnix": {
+    "description": "将常规日期时间转换为 Unix 时间戳。",
+    "options": "选项",
+    "outputOptions": "输出选项",
+    "shortDescription": "将日期转换为 Unix 时间戳。",
+    "title": "日期转 Unix 时间戳",
+    "toolInfo": {
+      "description": "将常规日期时间（如 YYYY-MM-DD HH:MM:SS）转换为 Unix 时间戳。可以提供 UTC 偏移量（如 YYYY-MM-DD HH:MM:SS +XX:XX），也可以选择本地时区。如果两者都未指定，默认使用 +00:00。",
+      "title": "日期转 Unix 时间戳"
+    },
+    "useLocalTime": "使用本地时间",
+    "useLocalTimeDescription": "按浏览器所在时区处理输入的日期时间，忽略另行指定的时区。"
+  },
+  "dateWeekdayCalculator": {
+    "dateSelection": "日期",
+    "dayDescription": "日",
+    "description": "在指定年份范围内，找出某月某日恰好是指定星期几的所有年份。",
+    "endYearDescription": "结束年份",
+    "errors": {
+      "emptyInput": "请填写所有字段",
+      "fallback": "输入无效",
+      "invalidDate": "所选月份没有这一天",
+      "invalidDay": "日期必须在 1 到 31 之间",
+      "invalidMonth": "月份必须在 1 到 12 之间",
+      "invalidWeekday": "星期值无效",
+      "invalidYear": "年份必须为 1 到 9999 之间的整数",
+      "invalidYearRange": "开始年份不能晚于结束年份"
+    },
+    "foundMatches_one": "找到 {{count}} 个符合条件的年份",
+    "foundMatches_other": "找到 {{count}} 个符合条件的年份",
+    "longDescription": "选择月、日和目标星期，再指定起止年份。工具会逐年检查，并列出所有符合条件的完整日期。如果选择 2 月 29 日，会自动跳过非闰年。输入无效日期（如 4 月 31 日）或错误的年份范围时，会显示相应提示。",
+    "monthDescription": "月",
+    "months": {
+      "1": "一月",
+      "2": "二月",
+      "3": "三月",
+      "4": "四月",
+      "5": "五月",
+      "6": "六月",
+      "7": "七月",
+      "8": "八月",
+      "9": "九月",
+      "10": "十月",
+      "11": "十一月",
+      "12": "十二月"
+    },
+    "noMatches": "指定范围内没有符合条件的年份。",
+    "resultTitle": "符合条件的年份",
+    "shortDescription": "查找指定日期恰逢某个星期几的年份",
+    "startYearDescription": "开始年份",
+    "title": "日期与星期计算器",
+    "toolInfo": {
+      "title": "什么是{{title}}？"
+    },
+    "weekdayDescription": "目标星期",
+    "weekdaySelection": "星期",
+    "weekdays": {
+      "friday": "星期五",
+      "monday": "星期一",
+      "saturday": "星期六",
+      "sunday": "星期日",
+      "thursday": "星期四",
+      "tuesday": "星期二",
+      "wednesday": "星期三"
+    },
+    "yearRange": "年份范围"
   }
 }

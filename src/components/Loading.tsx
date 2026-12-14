@@ -1,4 +1,3 @@
-import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
 import './Loading.css';
 
@@ -14,9 +13,9 @@ function Loading() {
         alignItems: 'center'
       }}
     >
-      <Typography color="primary">Loading</Typography>
       <Box
         id="spinner"
+        role="progressbar"
         sx={{
           '& > div': {
             backgroundColor: 'palette.secondary.main'

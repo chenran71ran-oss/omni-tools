@@ -1,4 +1,4 @@
-import { createWorker } from 'tesseract.js';
+import { createWorker, OEM } from 'tesseract.js';
 import { InitialValuesType } from './types';
 
 export const extractTextFromImage = async (
@@ -9,7 +9,10 @@ export const extractTextFromImage = async (
     const { language, detectParagraphs } = options;
 
     // Create a Tesseract worker
-    const worker = await createWorker(language);
+    const worker = await createWorker(language, OEM.LSTM_ONLY, {
+      workerPath: '/vendor/ocr-worker.js',
+      corePath: '/vendor/ocr'
+    });
 
     // Convert file to URL
     const imageUrl = URL.createObjectURL(file);

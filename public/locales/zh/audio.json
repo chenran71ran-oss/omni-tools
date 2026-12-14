@@ -50,7 +50,21 @@
     "timeSettings": "时间设置",
     "title": "修剪音频",
     "toolInfo": {
-      "title": "什么是 {{title}}？"
+      "title": "什么是 {{title}}？",
+      "longDescription": "指定音频的起止时间，可精确到秒以下。你可以从长音频中截取片段、去掉多余部分或制作短音频。支持 MP3、AAC 和 WAV 等格式，适合剪辑播客、制作音乐等用途。"
+    }
+  },
+  "loop": {
+    "description": "重复播放原音频并将其合成为一个音频文件。",
+    "inputTitle": "原始音频",
+    "loops": "循环",
+    "numberOfLoops": "循环次数",
+    "resultTitle": "循环后的音频",
+    "shortDescription": "制作循环音频文件",
+    "title": "循环音频",
+    "toolInfo": {
+      "description": "设置循环次数，即可将原音频重复指定次数，合成为一个音频文件。",
+      "title": "什么是{{title}}？"
     }
   }
 }

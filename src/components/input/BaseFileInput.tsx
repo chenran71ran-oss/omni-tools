@@ -28,6 +28,7 @@ export default function BaseFileInput({
   type
 }: BaseFileInputComponentProps) {
   const { t } = useTranslation();
+  const label = t(`baseFileInput.types.${type}` as const);
   const [preview, setPreview] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState<boolean>(false);
   const theme = useTheme();
@@ -91,7 +92,7 @@ export default function BaseFileInput({
         onChange(file);
       } else {
         showSnackBar(
-          `Invalid file type. Please use ${accept.join(', ')}`,
+          t('toolMultipleInput.invalidFileType'),
           'error'
         );
       }
@@ -145,7 +146,7 @@ export default function BaseFileInput({
   return (
     <Box>
       <InputHeader
-        title={title || 'Input ' + type.charAt(0).toUpperCase() + type.slice(1)}
+        title={title || t('toolMultipleInput.inputTitle', { type: label })}
       />
       <Box
         sx={{
@@ -200,7 +201,7 @@ export default function BaseFileInput({
                 variant="h6"
                 align="center"
               >
-                {t('baseFileInput.dropFileHere', { type })}
+                {t('baseFileInput.dropFileHere', { type: label })}
               </Typography>
             ) : (
               <Typography
@@ -210,7 +211,7 @@ export default function BaseFileInput({
                     : theme.palette.grey['600']
                 }
               >
-                {t('baseFileInput.selectFileDescription', { type })}
+                {t('baseFileInput.selectFileDescription', { type: label })}
               </Typography>
             )}
           </Box>

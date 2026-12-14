@@ -7,8 +7,7 @@ import { useTranslation } from 'react-i18next';
 import 'react-pdf/dist/esm/Page/TextLayer.css';
 import 'react-pdf/dist/esm/Page/AnnotationLayer.css';
 
-pdfjs.GlobalWorkerOptions.workerSrc =
-  '//cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+pdfjs.GlobalWorkerOptions.workerSrc = '/vendor/pdf.worker.min.js';
 
 interface Field {
   id: string;

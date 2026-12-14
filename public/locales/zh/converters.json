@@ -22,5 +22,36 @@
     "resultTitle": "WEBP 图像",
     "shortDescription": "使用质量控制将图像转换为 WebP 格式。",
     "title": "将图像转换为 WebP"
+  },
+  "convertToJPG": {
+    "description": "将多种格式的图片转换为 JPG，自定义画质和背景色。",
+    "failedToConvert": "图片转 JPG 失败，请重试。",
+    "inputTitle": "原始图片",
+    "options": {
+      "colorDescription": "背景色（用于透明图片）",
+      "quality": "转换质量：",
+      "qualityDescription": "数值越大，画质越好，文件也越大",
+      "title": "转换设置"
+    },
+    "resultTitle": "JPG 图片",
+    "shortDescription": "将图片转为 JPG 并调整画质",
+    "title": "图片转 JPG"
+  },
+  "videoToGif": {
+    "description": "截取视频中的指定片段，制作便于分享的 GIF 动图。",
+    "inputTitle": "原始视频",
+    "options": {
+      "endTime": "结束时间",
+      "high": "高",
+      "low": "低",
+      "mid": "中",
+      "quality": "画质",
+      "startTime": "开始时间",
+      "timestamps": "时间戳",
+      "ultra": "超高"
+    },
+    "resultTitle": "输出 GIF",
+    "shortDescription": "将视频转换为 GIF 动图",
+    "title": "视频转 GIF"
   }
 }

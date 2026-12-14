@@ -111,7 +111,19 @@
   "protectPdf": {
     "description": "Add password protection to your PDF files securely in your browser",
     "shortDescription": "Password protect PDF files securely",
-    "title": "Protect PDF"
+    "title": "Protect PDF",
+    "mismatch": "Passwords do not match",
+    "required": "Password cannot be empty",
+    "failed": "Failed to protect PDF: {{error}}",
+    "result": "Protected PDF",
+    "progress": "Protecting PDF",
+    "settings": "Password Settings",
+    "password": "Password",
+    "descriptionPassword": "Enter a password to protect your PDF",
+    "placeholder": "Enter password",
+    "confirm": "Confirm Password",
+    "repeat": "Re-enter your password to confirm",
+    "confirmPlaceholder": "Confirm password"
   },
   "rotatePdf": {
     "allPagesWillBeRotated": "All {{count}} pages will be rotated",

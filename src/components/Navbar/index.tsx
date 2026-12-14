@@ -40,7 +40,7 @@ const languages = [
   { code: 'nl', label: 'Nederlands' },
   { code: 'ru', label: 'Русский' },
   { code: 'uk', label: 'Українська' },
-  { code: 'zh', label: '中文' }
+  { code: 'zh', label: '简体中文' }
 ];
 
 const Navbar: React.FC<NavbarProps> = ({
@@ -120,15 +120,15 @@ const Navbar: React.FC<NavbarProps> = ({
       fontSize={30}
       icon={'ic:baseline-discord'}
     />,
-    <iframe
+    <Button
       key="github-star"
-      src="https://ghbtns.com/github-btn.html?user=iib0011&repo=omni-tools&type=star&count=true&size=large"
-      frameBorder="0"
-      scrolling="0"
-      width="150"
-      height="30"
-      title="GitHub"
-    ></iframe>,
+      href="https://github.com/iib0011/omni-tools"
+      target="_blank"
+      rel="noopener noreferrer"
+      color="inherit"
+    >
+      GitHub
+    </Button>,
     <Button
       key="translate"
       onClick={() => {
@@ -201,7 +201,7 @@ const Navbar: React.FC<NavbarProps> = ({
           >
             v{__APP_VERSION__} (
             <a
-              href={`https://github.com/iib0011/omni-tools/tree/${__COMMIT_HASH__}`}
+              href={`https://github.com/chenran71ran-oss/omni-tools/tree/${__COMMIT_HASH__}`}
               target="_blank"
               rel="noopener noreferrer"
               style={{ color: 'inherit' }}

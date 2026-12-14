@@ -8,7 +8,7 @@ import { CustomSnackBarContext } from '../../contexts/CustomSnackBarContext';
 import { useTranslation } from 'react-i18next';
 
 export default function ToolFileResult({
-  title = 'Result',
+  title,
   value,
   extension,
   loading,

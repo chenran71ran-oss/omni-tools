@@ -24,6 +24,10 @@ export type FullI18nKey = {
   [K in I18nNamespaces]: `${K}:${ParseKeys<K>}`;
 }[I18nNamespaces];
 
+i18n.on('languageChanged', (language) => {
+  document.documentElement.lang = language === 'zh' ? 'zh-CN' : language;
+});
+
 i18n
   .use(Backend)
   .use(LanguageDetector)
@@ -42,7 +46,7 @@ i18n
       'uk',
       'zh'
     ],
-    fallbackLng: 'en',
+    fallbackLng: ['zh', 'en'],
     interpolation: {
       escapeValue: false // react already safes from xss => https://www.i18next.com/translation-function/interpolation#unescape
     },
@@ -50,6 +54,7 @@ i18n
       loadPath: '/locales/{{lng}}/{{ns}}.json'
     },
     detection: {
+      order: ['querystring', 'localStorage'],
       lookupLocalStorage: 'lang',
       caches: ['localStorage'] // cache the detected lang back to localStorage
     }

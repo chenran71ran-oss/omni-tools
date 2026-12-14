@@ -133,7 +133,7 @@
       }
     },
     "splitterMode": "分离器模式",
-    "title": "撤销",
+    "title": "反转列表",
     "toolInfo": {
       "description": "使用此实用程序，您可以反转列表中项目的顺序。该实用程序首先将输入列表拆分成单个项目，然后从最后一个项目到第一个项目进行迭代，并在迭代过程中将每个项目打印到输出中。输入列表可以包含任何可以表示为文本数据的内容，包括数字、数值、字符串、单词、句子等。输入项分隔符也可以是正则表达式。例如，正则表达式 /[;,]/ 允许您使用逗号或分号分隔的项目。输入和输出列表项分隔符可以在选项中自定义。默认情况下，输入和输出列表均以逗号分隔。Listabulous！",
       "title": "什么是列表反转器？"
@@ -192,7 +192,7 @@
       }
     },
     "splitSeparatorDescription": "设置分隔符号或正则表达式。",
-    "title": "种类"
+    "title": "列表排序"
   },
   "truncate": {
     "description": "世界上最简单的基于浏览器的列表截断工具。输入您的列表并指定要保留的最大项目数。非常适合数据处理、列表管理或限制内容长度。",
@@ -223,5 +223,36 @@
       "title": "列表包装"
     },
     "wrapOptions": "包装选项"
+  },
+  "chunk": {
+    "deleteEmptyItems": "删除空项",
+    "deleteEmptyItemsDescription": "忽略空项，不在结果中显示。",
+    "description": "将列表按固定大小依次分组。可以补齐最后一组，并自定义分隔符及各组的前后缀。",
+    "emptyItemsAndPadding": "空项与填充",
+    "groupNumberDescription": "每组的项目数",
+    "groupSeparatorDescription": "组与组之间的分隔符",
+    "groupSizeAndSeparators": "分组大小与输出格式",
+    "inputItemSeparator": "输入项分隔符",
+    "inputTitle": "输入列表",
+    "itemSeparatorDescription": "组内各项之间的分隔符",
+    "leftWrapDescription": "每组的前缀",
+    "padNonFullGroups": "补齐不足一组的项目",
+    "padNonFullGroupsDescription": "最后一组的项目数不足时自动补齐。",
+    "paddingCharDescription": "用于补齐末组的字符或值。",
+    "resultTitle": "分组结果",
+    "rightWrapDescription": "每组的后缀",
+    "shortDescription": "将列表按固定大小分组",
+    "splitOperators": {
+      "regex": {
+        "description": "使用正则表达式拆分输入项。",
+        "title": "按正则表达式拆分"
+      },
+      "symbol": {
+        "description": "使用单个字符拆分输入项。",
+        "title": "按字符拆分"
+      }
+    },
+    "splitSeparatorDescription": "输入用于拆分列表项的分隔符或正则表达式。",
+    "title": "列表分组"
   }
 }

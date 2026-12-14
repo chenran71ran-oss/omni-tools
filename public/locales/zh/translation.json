@@ -13,9 +13,15 @@
   },
   "baseFileInput": {
     "copyFailed": "复制失败： {{error}}",
-    "dropFileHere": "放下你的 {{type}} 这里",
+    "dropFileHere": "将{{type}}拖到这里",
     "fileCopied": "文件已复制",
-    "selectFileDescription": "单击此处选择一个 {{type}} 在您的设备上，按 Ctrl+V 使用 {{type}} 从剪贴板中，或从桌面拖放文件"
+    "selectFileDescription": "点击选择{{type}}，也可以按 Ctrl+V 粘贴{{type}}，或将文件拖到这里",
+    "types": {
+      "image": "图片",
+      "audio": "音频",
+      "video": "视频",
+      "pdf": "PDF"
+    }
   },
   "categories": {
     "audio": {
@@ -32,7 +38,7 @@
     },
     "gif": {
       "description": "处理 GIF 动画的工具 - 创建透明 GIF、提取 GIF 帧、向 GIF 添加文本、裁剪、旋转、反转 GIF 等等。",
-      "title": "GIF工具"
+      "title": "GIF 工具"
     },
     "image-generic": {
       "description": "处理图片的工具——压缩、调整大小、裁剪、转换为 JPG、旋转、删除背景等等。",
@@ -52,11 +58,11 @@
     },
     "pdf": {
       "description": "处理 PDF 文件的工具 - 从 PDF 中提取文本、将 PDF 转换为其他格式、操作 PDF 等等。",
-      "title": "PDF工具"
+      "title": "PDF 工具"
     },
     "png": {
       "description": "处理 PNG 图像的工具 - 将 PNG 转换为 JPG、创建透明 PNG、更改 PNG 颜色、裁剪、旋转、调整 PNG 大小等等。",
-      "title": "PNG工具"
+      "title": "PNG 工具"
     },
     "seeAll": "查看全部 {{title}}",
     "string": {
@@ -86,23 +92,23 @@
   },
   "hero": {
     "brand": "OmniTools",
-    "description": "使用 OmniTools 提升您的工作效率，这是一款快速完成任务的终极工具包！数千个用户友好的实用程序，可直接通过浏览器编辑图像、文本、列表和数据。",
+    "description": "在浏览器中处理图片、音视频、文本和 PDF。搜索工具，或从下面的常用功能开始。",
     "examples": {
-      "calculateNumberSum": "计算数字和",
+      "calculateNumberSum": "数字求和",
       "changeGifSpeed": "更改 GIF 速度",
       "compressPng": "压缩 PNG",
       "createTransparentImage": "创建透明图像",
       "prettifyJson": "美化 JSON",
-      "sortList": "对列表进行排序",
+      "sortList": "列表排序",
       "splitPdf": "拆分 PDF",
       "splitText": "拆分文本",
       "trimVideo": "修剪视频"
     },
     "search": {
-      "noResult": "未找到结果 请尝试调整搜索或筛选条件",
+      "noResult": "未找到相关工具，请换个关键词或调整筛选条件。",
       "placeholder": "搜索所有工具"
     },
-    "title": "快速完成工作"
+    "title": "在线工具箱"
   },
   "inputFooter": {
     "clear": "清除",
@@ -112,25 +118,26 @@
   "list": {
     "group": {
       "description": "世界上最简单的基于浏览器的列表项分组工具。输入您的列表并指定分组条件，即可将项目按逻辑分组。非常适合分类数据、组织信息或创建结构化列表。支持自定义分隔符和各种分组选项。",
-      "name": "团体",
+      "name": "列表分组",
       "shortDescription": "按共同属性对列表项进行分组"
     },
     "reverse": {
       "description": "这是一个基于浏览器的超级简单的应用程序，可以反向打印所有列表项。输入项可以用任意符号分隔，并且您还可以更改反向列表项的分隔符。",
-      "name": "撤销",
+      "name": "反转列表",
       "shortDescription": "快速反转列表"
     },
     "sort": {
       "description": "这是一款基于浏览器的超级简单应用程序，可以对列表中的项目进行排序，并按升序或降序排列。您可以按字母顺序、数字或长度对项目进行排序。您还可以删除重复和空白的项目，以及修剪周围有空格的单个项目。您可以使用任何分隔符分隔输入列表项，也可以使用正则表达式分隔它们。此外，您还可以为排序后的输出列表创建新的分隔符。",
-      "name": "种类",
+      "name": "列表排序",
       "shortDescription": "快速对列表进行排序"
     }
   },
   "navbar": {
     "buyMeACoffee": "请我喝杯咖啡",
     "hireMe": "雇用我",
-    "home": "家",
-    "tools": "工具"
+    "home": "首页",
+    "tools": "工具",
+    "helpTranslate": "协助翻译"
   },
   "number": {
     "generate": {
@@ -145,7 +152,7 @@
     }
   },
   "numericInputWithUnit": {
-    "unit": "单元"
+    "unit": "单位"
   },
   "pdf": {
     "compressPdf": {
@@ -196,12 +203,12 @@
     },
     "reverse": {
       "description": "世界上最简单的基于浏览器的文本反转工具。输入任意文本即可立即逐字符反转。非常适合创建镜像文本、分析回文或玩转文本模式。反转时保留空格和特殊字符。",
-      "name": "撤销",
+      "name": "反转文本",
       "shortDescription": "逐个字符地反转任何文本"
     },
     "toMorse": {
       "description": "世界上最简单的基于浏览器的文本转摩尔斯电码工具。只需在左侧输入框中输入文本，即可立即在输出区域获得摩尔斯电码。功能强大、免费且快速。输入文本，即可获得摩尔斯电码。",
-      "name": "字符串到莫尔斯",
+      "name": "文本转摩尔斯电码",
       "shortDescription": "快速将文本编码为摩尔斯电码"
     },
     "uppercase": {
@@ -230,12 +237,17 @@
     "copied": "文件已复制",
     "copyFailed": "复制失败： {{error}}",
     "loading": "正在加载...这可能需要一点时间。",
-    "result": "结果"
+    "result": "结果",
+    "ready": "文件已就绪，点击下方按钮下载。",
+    "downloadAll": "打包下载全部文件（ZIP）"
   },
   "toolMultipleInput": {
     "deleteFile": "删除文件",
     "inputTitle": "输入 {{type}}",
-    "noFilesSelected": "未选择任何文件"
+    "noFilesSelected": "未选择任何文件",
+    "dropFilesHere": "将文件拖到这里",
+    "invalidFileType": "文件类型无效，请选择支持的文件类型。",
+    "selectFilesDescription": "点击此处从设备中选择文件，或将文件拖到这里"
   },
   "toolOptions": {
     "title": "工具选项"
@@ -259,5 +271,13 @@
   "userTypes": {
     "developers": "开发人员",
     "generalUsers": "普通用户"
+  },
+  "converters": {
+    "audioconverter": {
+      "description": "在不同音频格式之间转换。",
+      "longDescription": "将音频文件从一种格式转换为另一种格式，支持多种常用音频格式。",
+      "shortDescription": "将音频文件转换为多种格式。",
+      "title": "音频格式转换"
+    }
   }
 }

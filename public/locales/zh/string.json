@@ -149,7 +149,7 @@
     "shortDescription": "逐个字符地反转任何文本",
     "skipEmptyLines": "跳过空行",
     "skipEmptyLinesDescription": "输出中的空行将被删除",
-    "title": "撤销",
+    "title": "反转文本",
     "trimWhitespace": "修剪空格",
     "trimWhitespaceDescription": "删除每行的前导和尾随空格"
   },
@@ -322,6 +322,102 @@
       "longDescription": "此工具会对字符串进行 URL 编码。特殊 URL 字符会被转换为百分号编码。这种编码之所以称为百分号编码，是因为每个字符的数值都会被转换为百分号，后跟两位十六进制值。十六进制值根据字符的代码点值确定。例如，空格会被转义为 %20，冒号会被转义为 %3a，斜杠会被转义为 %2f。非特殊字符保持不变。如果您还需要将非特殊字符转换为百分号编码，我们还添加了一个额外的选项来实现此目的。选择“encode-non-special-chars”选项即可启用此行为。",
       "shortDescription": "快速对字符串进行 URL 转义。",
       "title": "字符串 URL 编码器"
+    }
+  },
+  "emailExtractor": {
+    "description": "粘贴文本，即可提取其中的所有电子邮箱地址并生成列表。",
+    "options": {
+      "title": "提取选项",
+      "uniqueDesc": "仅保留不重复的邮箱地址",
+      "uniqueTitle": "去除重复项"
+    },
+    "shortDescription": "从文本中提取邮箱地址",
+    "title": "邮箱地址提取"
+  },
+  "slugGenerator": {
+    "description": "将任意文本转换为适用于网址的短标识。",
+    "inputTitle": "输入文本",
+    "longDescription": "将任意文本转换为简洁、适合搜索引擎收录的网址片段。支持空格、特殊字符、重音字母和多行输入，可批量将文章标题、商品名称或页面标题转换为格式统一、易读的网址片段。",
+    "options": {
+      "caseDescription": "保留输入文本的大小写，不统一转为小写",
+      "caseLabel": "区分大小写",
+      "title": "网址片段选项"
+    },
+    "resultTitle": "网址片段",
+    "shortDescription": "根据文本生成网址片段。",
+    "title": "网址片段生成器"
+  },
+  "tableTextConverter": {
+    "title": "表格文本转换",
+    "description": "在 Markdown、CSV、TSV、HTML、MySQL 查询结果和 JSON 格式之间转换表格文本。",
+    "shortDescription": "在 Markdown、CSV、HTML、MySQL 和 JSON 之间转换表格",
+    "longDescription": "支持 Markdown 表格、CSV、TSV、HTML 表格、MySQL 命令行查询结果和 JSON 数组等格式。粘贴表格后，可自动识别输入格式，选好输出格式即可转换。例如，将 MySQL 查询结果转换为 Markdown 表格以便写入文档，将 HTML 表格转换为 CSV 以导入电子表格，或将 JSON 数据转成便于阅读的表格。",
+    "inputTitle": "输入表格",
+    "resultTitle": "转换后的表格",
+    "options": "换算选项",
+    "inputFormat": "输入格式",
+    "outputFormat": "输出格式",
+    "autoDetect": "自动识别输入格式（推荐）",
+    "error": "错误"
+  },
+  "textCompare": {
+    "description": "比较两段文本，突出显示新增、删除和修改的内容。",
+    "inputTitle": "输入文本",
+    "longDescription": "快速找出两个文本版本的差异，突出显示新增、删除和修改的内容，便于审阅修改、跟踪变化或比较文档。可以按单词或字符进行比较。",
+    "options": {
+      "charLevel": "按字符",
+      "levelDesc": "选择比较的精细程度。按单词比较会标出有变化的词，按字符比较能发现更细微的差异。",
+      "title": "比较设置",
+      "wordLevel": "按单词"
+    },
+    "resultTitle": "差异对照",
+    "shortDescription": "快速比较两段文本并找出差异",
+    "title": "文本比较"
+  },
+  "urlEditor": {
+    "addParameter": "添加参数",
+    "credentialsNotSupported": "不支持包含用户名或密码的网址。",
+    "delete": "删除",
+    "deleteParamAriaLabel": "删除第 {{row}} 行参数",
+    "generatedUrl": "生成的网址",
+    "hash": "片段标识符",
+    "hashPlaceholder": "section",
+    "host": "主机名",
+    "hostPlaceholder": "example.com",
+    "inputTitle": "输入网址",
+    "invalidUrl": "网址无效",
+    "key": "键",
+    "noParameters": "没有查询参数",
+    "paramKeyAriaLabel": "第 {{row}} 行参数名",
+    "paramValueAriaLabel": "第 {{row}} 行参数值",
+    "parseButton": "解析网址",
+    "path": "路径",
+    "pathPlaceholder": "search",
+    "protocol": "协议",
+    "queryParameters": "查询参数",
+    "toolInfo": {
+      "description": "粘贴网址并点击“解析网址”，即可查看和编辑各部分。",
+      "longDescription": "将网址拆分为协议、主机名、路径、片段标识符和查询参数，供你逐项编辑。修改原网址后，再次点击“解析网址”即可刷新详情。你可以增删或修改内容，再复制生成的网址。整个过程不会向服务器发送请求。",
+      "shortDescription": "查看和编辑网址及查询参数。",
+      "title": "网址编辑器"
+    },
+    "urlDetails": "网址详情",
+    "value": "值"
+  },
+  "bcrypt": {
+    "title": "Bcrypt",
+    "inputTitle": "输入字符串",
+    "resultTitle": "哈希结果",
+    "shortDescription": "使用 Bcrypt 计算字符串哈希值",
+    "description": "使用 Bcrypt 算法计算字符串的哈希值。",
+    "options": {
+      "title": "选项",
+      "saltTitle": "计算成本因子",
+      "saltDesc": "设置 Bcrypt 哈希计算的成本因子。"
+    },
+    "toolInfo": {
+      "title": "什么是 Bcrypt？",
+      "longDescription": "Bcrypt 是一种用于处理密码等敏感字符串的哈希算法。成本因子决定哈希运算所需的计算量。"
     }
   }
 }
